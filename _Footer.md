@@ -9,7 +9,7 @@ M | US-06. Crear las hitbox
 S | US-07. Crear el combo basico del primer personaje
 S | US-08. Sonidos de personajes
 C | US-09. Musica
-C | US-10. Buscar los sprites para los escenarios de batalla
+S | US-10. Buscar los sprites para los escenarios de batalla
 C | US-11. Buscar sprites de las particulas (polvo, golpes, sangre, estela de movimiento)
 C | US-12. Crear contador para la pelea
 C | US-13. 
