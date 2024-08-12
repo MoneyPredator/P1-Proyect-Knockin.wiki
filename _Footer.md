@@ -14,7 +14,12 @@ C | US-11. Buscar sprites de las particulas (polvo, golpes, sangre, estela de mo
 C | US-12. Crear contador para la pelea
 M | US-13. Crear las animacion de personaje estatico
 M | US-14. Crear las animacion de personaje en movimiento
-S | US-14. Crear las animacion de salto del personaje
+S | US-15. Crear las animacion de salto del personaje
+M | US-16. Crear barras de vida personaje
+M | US-17. Matematica de los golpes recibidos
+W | US-18. Crear sombras
+M | US-19. Crear Combos especiales de los personajes
+M | US-20. Crear barra de carga para el combo especial
 
 
 
