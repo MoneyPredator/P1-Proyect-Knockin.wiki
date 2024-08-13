@@ -1,4 +1,3 @@
-# Welcome to Knock In Wiki!
 ## Knock In – the fighting game that redefines 2D competition!
 
 If you're a true fighting game enthusiast, Knock In is the experience you've been waiting for. This is a pixelated fighting game, designed for PC, that tests your skill in deathmatch battles against relentless opponents. Forget about boring pay-to-win games; here, victory is earned through skill, not your wallet.
