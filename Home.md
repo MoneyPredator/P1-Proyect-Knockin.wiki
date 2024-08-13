@@ -1,2 +1,2 @@
-# Welcome to Regular Fights wiki!
+# Welcome to Knock In wiki!
 uwu
