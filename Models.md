@@ -22,3 +22,8 @@ M | US-17. Matematica de los golpes recibidos
 W | US-18. Crear ultis de los personajes
 M | US-19. Crear Combos especiales de los personajes
 M | US-20. Crear barra de carga para el combo especial
+
+
+# Domain Model
+
+![image](https://github.com/user-attachments/assets/f793edae-984d-4cf3-b651-fff094e80751)
