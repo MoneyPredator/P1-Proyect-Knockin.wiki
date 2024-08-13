@@ -1,2 +1,2 @@
-# Welcome to Knock In wiki!
+# Welcome to Knock In Wiki!
 uwu
