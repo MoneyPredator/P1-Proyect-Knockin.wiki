@@ -19,7 +19,7 @@ M | US-14. Crear las animacion de personaje en movimiento
 S | US-15. Crear las animacion de salto del personaje
 M | US-16. Crear barras de vida personaje
 M | US-17. Matematica de los golpes recibidos
-W | US-18. Crear sombras
+W | US-18. Crear ultis de los personajes
 M | US-19. Crear Combos especiales de los personajes
 M | US-20. Crear barra de carga para el combo especial
 
