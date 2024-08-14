@@ -7,7 +7,7 @@ Knock In allows you to choose from a variety of unique characters, each with the
 Dare to Knock In and show what you're made of!
 
 
-## Sneaks Peeks
+## Sneaks Peeks (Development)
 Upload Knock In progress
 ### Possible Maps
 
