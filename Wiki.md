@@ -8,7 +8,7 @@ Dare to Knock In and show what you're made of!
 
 
 ## Sneaks Peeks
-
+Upload the Knock In progress
 ### Possible Maps
 
 #### Naruto
@@ -25,6 +25,6 @@ Dare to Knock In and show what you're made of!
 #### Goku
 ![image](https://github.com/user-attachments/assets/fd7f7367-d4d2-4751-9e07-b8da6f815080)
 
-#### IronMan
+#### Ironman
 ![image](https://github.com/user-attachments/assets/f9333471-271d-433e-82ad-ae385589966c)
 
