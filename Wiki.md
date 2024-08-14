@@ -11,13 +11,13 @@ Dare to Knock In and show what you're made of!
 
 ### Possible Maps
 
-Naruto
+#### Naruto
 ![Uchiha Hideout](https://github.com/user-attachments/assets/6c053577-e576-40cf-b18e-40aef71fa973)
 
-Slum Fight
+#### Slum Fight
 ![Slums](https://github.com/user-attachments/assets/b8a628b0-2271-4b1f-a017-b58417757fcb)
 
-Mario
+### Mario
 ![Stages](https://github.com/user-attachments/assets/65feaf56-fd01-45ce-bdac-7da50e18c32e)
 
 ### Possible Characters
