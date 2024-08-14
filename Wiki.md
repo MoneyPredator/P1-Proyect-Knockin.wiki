@@ -17,7 +17,7 @@ Dare to Knock In and show what you're made of!
 #### Slum Fight
 ![Slums](https://github.com/user-attachments/assets/b8a628b0-2271-4b1f-a017-b58417757fcb)
 
-### Mario
+#### Mario
 ![Stages](https://github.com/user-attachments/assets/65feaf56-fd01-45ce-bdac-7da50e18c32e)
 
 ### Possible Characters
