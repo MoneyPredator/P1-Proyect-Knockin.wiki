@@ -1,10 +1,10 @@
 We use the MOSCOW technique as we find it very easy and comprehensive, because this technique allows us to classify our requirements in a simple way by thinking carefully about what is needed in a project when defining it. In addition, this technique covers a wide range of concepts using initials which will help us at the time of the agreement of requirements. 
 
-Tecnica Moscouw | US  | # Sprint
+Tecnica Moscouw | US | # Sprint
 -- | --
 M | US-01. Aprender a usar el motor grafico |
 M | US-02. Elegir el nombre del juego |
-M | US-03. Seleccionar los sprites para los personajes |
+M | US-03. Seleccionar los sprites para los personajes | 
 S | US-04. Crear el primer escenario |
 M | US-05. Crear las colisiones |
 M | US-06. Crear las hitbox |
