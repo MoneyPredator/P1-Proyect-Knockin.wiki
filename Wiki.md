@@ -8,3 +8,5 @@ Dare to Knock In and show what you're made of!
 
 
 ## Sneaks Peeks
+
+![Uchiha Hideout](https://github.com/user-attachments/assets/6c053577-e576-40cf-b18e-40aef71fa973)
