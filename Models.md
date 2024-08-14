@@ -23,6 +23,9 @@ W | US-18. Crear ultis de los personajes
 M | US-19. Crear Combos especiales de los personajes
 M | US-20. Crear barra de carga para el combo especial
 
+# Product Vision Board
+![image](https://github.com/user-attachments/assets/9af5157e-247a-4846-b143-0bff8033e8cd)
+
 
 # Domain Model
 
