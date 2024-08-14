@@ -8,7 +8,7 @@ Dare to Knock In and show what you're made of!
 
 
 ## Sneaks Peeks
-Upload the Knock In progress
+Upload Knock In progress
 ### Possible Maps
 
 #### Naruto
