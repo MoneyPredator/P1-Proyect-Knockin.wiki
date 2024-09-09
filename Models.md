@@ -45,7 +45,7 @@ This diagram shows how a 2D fighting game works, like in MUGEN. Here’s a simpl
 MUGEN: The game engine that holds all the characters and battle stages, as well as different game modes.
 
 # High-Level Diagram
-![image](https://github.com/user-attachments/assets/4579119c-0de3-4d37-8b02-f58b8fd1fa84)
+![image](https://github.com/user-attachments/assets/33fce261-1c37-4ff0-91aa-8883b480e2d0)
 <h2>- Description<h2>
 
 # Deployment Diagram
