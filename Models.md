@@ -30,6 +30,6 @@ M | US-20. Crear barra de carga para el combo especial | 3
 
 # Domain Model
 
-[![image](https://github.com/user-attachments/assets/f793edae-984d-4cf3-b651-fff094e80751)](https://github.com/MoneyPredator/P1-Proyect-Knockin.wiki.git)
+[[![image](https://github.com/user-attachments/assets/f793edae-984d-4cf3-b651-fff094e80751)](https://github.com/MoneyPredator/P1-Proyect-Knockin.wiki.git)](https://github.com/MoneyPredator/P1-Proyect-Knockin.wiki.git)
 
 # High-Level Diagram
