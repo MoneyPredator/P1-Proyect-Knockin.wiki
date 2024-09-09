@@ -1,6 +1,6 @@
 We use the MOSCOW technique as we find it very easy and comprehensive, because this technique allows us to classify our requirements in a simple way by thinking carefully about what is needed in a project when defining it. In addition, this technique covers a wide range of concepts using initials which will help us at the time of the agreement of requirements. 
 
-# -Moscow Technique
+# Moscow Technique
 Tecnica Moscouw | US | # Sprint
 -- | -- | --
 M | US-01. Aprender a usar el motor grafico | 1
@@ -24,16 +24,18 @@ W | US-18. Crear ultis de los personajes | 3
 M | US-19. Crear Combos especiales de los personajes | 2
 M | US-20. Crear barra de carga para el combo especial | 3
 
-# -Product Vision Board
+# Product Vision Board
 ![image](https://github.com/user-attachments/assets/9af5157e-247a-4846-b143-0bff8033e8cd)
 <h3>--Description<h3>
 <body>ola <body
 
-# -Domain Model
+# Domain Model
 
 ![image](https://github.com/user-attachments/assets/cead4508-d675-4225-9849-50b164fe591a)
 <h3>--Description<h3>
 <body>ola <body>
 
-# -High-Level Diagram
+# High-Level Diagram
 ![image](https://github.com/user-attachments/assets/a1c57269-3d6a-47cf-9f9e-1eb98a96e0ba)
+<h3>--Description<h3>
+<body>ola <body
