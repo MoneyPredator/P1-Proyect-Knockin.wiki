@@ -57,7 +57,6 @@ This diagram outlines the game development flow:
 
 # Deployment Diagram
 ![image](https://github.com/user-attachments/assets/f539e370-5663-42f6-8951-2d126b8db24d)
-<h2>- Description<h2>
 
 
 # Relational Data Base Model
