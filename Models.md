@@ -3,26 +3,26 @@ We use the MOSCOW technique as we find it very easy and comprehensive, because t
 # Moscow Technique
 Tecnica Moscouw | US | # Sprint
 -- | -- | --
-M | US-01. Aprender a usar el motor grafico | 1
-M | US-02. Elegir el nombre del juego | 1
-M | US-03. Seleccionar los sprites para los personajes | 1
-S | US-04. Crear el primer escenario | 1
-M | US-05. Crear las colisiones | 2
-M | US-06. Crear las hitbox | 2
-S | US-07. Crear el combo basico del primer personaje | 2
-S | US-08. Sonidos de personajes | 3
-C | US-09. Musica | 3
-S | US-10. Buscar los sprites para los escenarios de batalla | 1
-C | US-11. Buscar sprites de las particulas (polvo, golpes, sangre, estela de movimiento) | 2
-C | US-12. Crear contador para la pelea | 3
-M | US-13. Crear las animacion de personaje estatico | 1
-M | US-14. Crear las animacion de personaje en movimiento | 1
-S | US-15. Crear las animacion de salto del personaje | 1
-M | US-16. Crear barras de vida personaje | 2
-M | US-17. Matematica de los golpes recibidos | 3
-W | US-18. Crear ultis de los personajes | 3
-M | US-19. Crear Combos especiales de los personajes | 2
-M | US-20. Crear barra de carga para el combo especial | 3
+M | US-01. Lear M.U.G.E.N | 1
+M | US-02. Choose the game's name | 1
+M | US-03. Look for charactera sprites | 1
+S | US-04. Create first battle stage| 1
+M | US-05. Create colissions | 2
+M | US-06. Create hitbox | 2
+S | US-07. Create the basic combo | 2
+S | US-08. Character sounds | 3
+C | US-09. Music | 3
+S | US-10. Look for battle stages sprites | 1
+C | US-11. Look for effects sprites (dust, punch, blood, aura) | 2
+C | US-12. Create timer for battle | 3
+M | US-13. Create stand animation | 1
+M | US-14. Create the movement for character | 1
+S | US-15. Create jump animation | 1
+M | US-16. Create health point bar  | 2
+M | US-17. Create consecutive combos | 3
+W | US-18. Create specials attack | 3
+M | US-19. Create specials combos| 2
+M | US-20. Create the power charge | 3
 
 # Product Vision Board
 ![image](https://github.com/user-attachments/assets/9af5157e-247a-4846-b143-0bff8033e8cd)
