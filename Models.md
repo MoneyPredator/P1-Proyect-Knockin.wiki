@@ -1,7 +1,7 @@
 We use the MOSCOW technique as we find it very easy and comprehensive, because this technique allows us to classify our requirements in a simple way by thinking carefully about what is needed in a project when defining it. In addition, this technique covers a wide range of concepts using initials which will help us at the time of the agreement of requirements. 
 
 # Moscow Technique
-Tecnica Moscouw | US | # Sprint
+ Moscouw Technique | US | # Sprint
 -- | -- | --
 M | US-01. Learn M.U.G.E.N | 1
 M | US-02. Choose the game's name | 1
