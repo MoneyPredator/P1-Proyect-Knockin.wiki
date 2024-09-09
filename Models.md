@@ -38,6 +38,7 @@ M | US-20. Crear barra de carga para el combo especial | 3
 # High-Level Diagram
 ![image](https://github.com/user-attachments/assets/a1c57269-3d6a-47cf-9f9e-1eb98a96e0ba)
 <h3>--Description<h3>
+
 This diagram shows how a 2D fighting game works, like in MUGEN. Here’s a simple explanation:
 
 Player: A person who plays the game by controlling a character.
