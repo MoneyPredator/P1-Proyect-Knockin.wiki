@@ -47,6 +47,11 @@ MUGEN: The game engine that holds all the characters and battle stages, as well 
 ![image](https://github.com/user-attachments/assets/33fce261-1c37-4ff0-91aa-8883b480e2d0)
 <h2>- Description<h2>
 
+* User Interface: Manages menus and visual effects for player interaction.
+* Game Program: Handles core mechanics like combat, intros, special moves, outros, and battle stages.
+* Game Engine: Processes sound, animations, and screen transitions.
+* User Experience: Delivers the final gameplay and sound on the PC platform.
+
 # Deployment Diagram
 ![image](https://github.com/user-attachments/assets/f539e370-5663-42f6-8951-2d126b8db24d)
 <h2>- Description<h2>
