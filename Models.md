@@ -83,5 +83,8 @@ Stages in MUGEN are saved in the stages folder with a .def file format, which de
 
 Sound effects and background music for characters and stages are stored in sound files like .wav or .mp3, which are referenced within the corresponding .def files.
 
+#Component Diagram
+![image](https://github.com/user-attachments/assets/bd1f1f38-4d3c-4548-a20c-7035181bc20f)
+<h2>- Description<h2>
 
 
