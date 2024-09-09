@@ -27,18 +27,12 @@ M | US-20. Crear barra de carga para el combo especial | 3
 # Product Vision Board
 ![image](https://github.com/user-attachments/assets/9af5157e-247a-4846-b143-0bff8033e8cd)
 <h3>--Description<h3>
-<body>ola <body>
+
 
 # Domain Model
 
 ![image](https://github.com/user-attachments/assets/cead4508-d675-4225-9849-50b164fe591a)
 <h3>--Description<h3>
-<body>ola <body>
-
-# High-Level Diagram
-![image](https://github.com/user-attachments/assets/a1c57269-3d6a-47cf-9f9e-1eb98a96e0ba)
-<h3>--Description<h3>
-
 This diagram shows how a 2D fighting game works, like in MUGEN. Here’s a simple explanation:
 
 Player: A person who plays the game by controlling a character.
@@ -48,4 +42,10 @@ Character: The fighter the player controls. Each character has a name, health, s
 Battle Stage: The arena where the fight happens. It has a timer, invisible barriers (colliders), an optional hidden surprise (Easter egg), and a background.
 
 MUGEN: The game engine that holds all the characters and battle stages, as well as different game modes.
+
+# High-Level Diagram
+![image](https://github.com/user-attachments/assets/a1c57269-3d6a-47cf-9f9e-1eb98a96e0ba)
+<h3>--Description<h3>
+
+
 
