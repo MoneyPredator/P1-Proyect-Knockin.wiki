@@ -22,7 +22,7 @@ M | US-16. Create health point bar  | 2
 M | US-17. Create consecutive combos | 3
 W | US-18. Create specials attack | 3
 M | US-19. Create specials combos| 2
-M | US-20. Create the power charge | 3
+M | US-20. Create the power charge bar | 3
 
 # Product Vision Board
 ![image](https://github.com/user-attachments/assets/9af5157e-247a-4846-b143-0bff8033e8cd)
