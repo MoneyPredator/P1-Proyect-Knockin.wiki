@@ -50,7 +50,7 @@ MUGEN: The game engine that holds all the characters and battle stages, as well 
 
 
 # Relationa Data Base Model
-![image](https://github.com/user-attachments/assets/b79615fc-f6ca-42c6-aab6-44f95f500b2a)
+![image](https://github.com/user-attachments/assets/145957df-24d5-4d7c-b7e8-3290423227de)
 <h3>--Description<h3>
 
 
