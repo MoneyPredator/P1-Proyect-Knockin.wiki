@@ -55,7 +55,7 @@ MUGEN: The game engine that holds all the characters and battle stages, as well 
 
 In MUGEN, there is no traditional database model like the one you would find in a relational database management system (SQL) or NoSQL. Instead of a structured database, MUGEN works with independent files organized into folders, where each game component (characters, stages, sounds, etc.) is stored in text and multimedia files.
 
-<h4>--- Characters<h4>
+<b><h4>--- Characters<h4><b>
 
 Characters in MUGEN are stored as individual files and folders. Each character has its own folder within the chars directory, which includes:
 
