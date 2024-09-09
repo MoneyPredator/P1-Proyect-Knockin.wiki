@@ -26,7 +26,6 @@ M | US-20. Crear barra de carga para el combo especial | 3
 
 # Product Vision Board
 ![image](https://github.com/user-attachments/assets/9af5157e-247a-4846-b143-0bff8033e8cd)
-<h2>- Description<h2>
 
 
 # Domain Model
