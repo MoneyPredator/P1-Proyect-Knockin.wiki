@@ -26,13 +26,13 @@ M | US-20. Crear barra de carga para el combo especial | 3
 
 # Product Vision Board
 ![image](https://github.com/user-attachments/assets/9af5157e-247a-4846-b143-0bff8033e8cd)
-<h3>--Description<h3>
+<h3>-- Description<h3>
 
 
 # Domain Model
 
 ![image](https://github.com/user-attachments/assets/cead4508-d675-4225-9849-50b164fe591a)
-<h3>--Description<h3>
+<h3>-- Description<h3>
 
 This diagram shows how a 2D fighting game works, like in MUGEN. Here’s a simple explanation:
 
@@ -46,7 +46,7 @@ MUGEN: The game engine that holds all the characters and battle stages, as well 
 
 # High-Level Diagram
 ![image](https://github.com/user-attachments/assets/a1c57269-3d6a-47cf-9f9e-1eb98a96e0ba)
-<h3>--Description<h3>
+<h3>-- Description<h3>
 
 
 # Relationa Data Base Model
@@ -55,7 +55,7 @@ MUGEN: The game engine that holds all the characters and battle stages, as well 
 
 In MUGEN, there is no traditional database model like the one you would find in a relational database management system (SQL) or NoSQL. Instead of a structured database, MUGEN works with independent files organized into folders, where each game component (characters, stages, sounds, etc.) is stored in text and multimedia files.
 
-<h4>---Characters<h4>
+<h4>--- Characters<h4>
 
 Characters in MUGEN are stored as individual files and folders. Each character has its own folder within the chars directory, which includes:
 
@@ -66,7 +66,7 @@ Characters in MUGEN are stored as individual files and folders. Each character h
 .cns files: Configure the character's physical properties, like speed, strength, gravity, etc.
 .snd files: Store sound effects and the character’s voice.
 
-<h4>---Stages<h4>
+<h4>--- Stages<h4>
 
 Stages in MUGEN are saved in the stages folder with a .def file format, which defines the appearance, background, and dimensions of the stage. These files also reference external images (in .sff or .png format) for background sprites and special effects
 
