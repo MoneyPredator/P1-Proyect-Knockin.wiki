@@ -90,6 +90,7 @@ Sound effects and background music for characters and stages are stored in sound
 # Component Diagram
 ![image](https://github.com/user-attachments/assets/bd1f1f38-4d3c-4548-a20c-7035181bc20f)
 <h2>- Description<h2>
+
 This diagram represents the flow of interactions in a MUGEN game system:
 
 Player: Interacts with the game through the interface.
