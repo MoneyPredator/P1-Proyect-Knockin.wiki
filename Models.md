@@ -28,10 +28,10 @@ M | US-20. Crear barra de carga para el combo especial | 3
 ![image](https://github.com/user-attachments/assets/9af5157e-247a-4846-b143-0bff8033e8cd)
 
 
-# Domain Model
+# -Domain Model
 
 ![image](https://github.com/user-attachments/assets/cead4508-d675-4225-9849-50b164fe591a)
-<h3>Description<h3>
+<h3>--Description<h3>
 <body>ola <body>
 
 # High-Level Diagram
