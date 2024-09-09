@@ -53,7 +53,22 @@ MUGEN: The game engine that holds all the characters and battle stages, as well 
 ![image](https://github.com/user-attachments/assets/145957df-24d5-4d7c-b7e8-3290423227de)
 <h3>--Description<h3>
 
+In MUGEN, there is no traditional database model like the one you would find in a relational database management system (SQL) or NoSQL. Instead of a structured database, MUGEN works with independent files organized into folders, where each game component (characters, stages, sounds, etc.) is stored in text and multimedia files.
 
+<h4>--Characters<h4>
+
+Characters in MUGEN are stored as individual files and folders. Each character has its own folder within the chars directory, which includes:
+
+.def files: Define the character's properties, such as their name, animations, and stats.
+.sff files: Contain the character’s images (sprites).
+.air files: Store the animations of the character’s movements.
+.cmd files: Define control commands and special moves.
+.cns files: Configure the character's physical properties, like speed, strength, gravity, etc.
+.snd files: Store sound effects and the character’s voice.
+
+<h4>--Stages<h4>
+
+Stages in MUGEN are saved in the stages folder with a .def file format, which defines the appearance, background, and dimensions of the stage. These files also reference external images (in .sff or .png format) for background sprites and special effects
 
 
 
