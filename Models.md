@@ -32,6 +32,7 @@ M | US-20. Create the power charge | 3
 
 ![image](https://github.com/user-attachments/assets/cead4508-d675-4225-9849-50b164fe591a)
 <h2>- Description<h2>
+
 This diagram shows how a 2D fighting game works, like in MUGEN. Here’s a simple explanation:
 
 
