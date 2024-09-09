@@ -36,11 +36,11 @@ M | US-20. Crear barra de carga para el combo especial | 3
 
 This diagram shows how a 2D fighting game works, like in MUGEN. Here’s a simple explanation:
 
-Player: A person who plays the game by controlling a character.
+* Player: A person who plays the game by controlling a character.
 
-Character: The fighter the player controls. Each character has a name, health, special moves, animations, and effects (like fire or smoke).
+* Character: The fighter the player controls. Each character has a name, health, special moves, animations, and effects (like fire or smoke).
 
-Battle Stage: The arena where the fight happens. It has a timer, invisible barriers (colliders), an optional hidden surprise (Easter egg), and a background.
+* Battle Stage: The arena where the fight happens. It has a timer, invisible barriers (colliders), an optional hidden surprise (Easter egg), and a background.
 
 MUGEN: The game engine that holds all the characters and battle stages, as well as different game modes.
 
@@ -59,17 +59,17 @@ In MUGEN, there is no traditional database model like the one you would find in 
 
 Characters in MUGEN are stored as individual files and folders. Each character has its own folder within the chars directory, which includes:
 
-.def files: Define the character's properties, such as their name, animations, and stats.
+* .def files: Define the character's properties, such as their name, animations, and stats.
 
-.sff files: Contain the character’s images (sprites).
+* .sff files: Contain the character’s images (sprites).
 
-.air files: Store the animations of the character’s movements.
+* .air files: Store the animations of the character’s movements.
 
-.cmd files: Define control commands and special moves.
+* .cmd files: Define control commands and special moves.
 
-.cns files: Configure the character's physical properties, like speed, strength, gravity, etc.
+* .cns files: Configure the character's physical properties, like speed, strength, gravity, etc.
 
-.snd files: Store sound effects and the character’s voice.
+* .snd files: Store sound effects and the character’s voice.
 
 <h3>--- Stages<h3>
 
