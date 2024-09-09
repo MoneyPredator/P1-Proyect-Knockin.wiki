@@ -90,5 +90,12 @@ Sound effects and background music for characters and stages are stored in sound
 # Component Diagram
 ![image](https://github.com/user-attachments/assets/bd1f1f38-4d3c-4548-a20c-7035181bc20f)
 <h2>- Description<h2>
+This diagram represents the flow of interactions in a MUGEN game system:
 
+Player: Interacts with the game through the interface.
+M.U.G.E.N: The core game engine that connects everything:
+* Game Mode: Determines the type of gameplay.
+* Characters: Holds the character data, which includes individual statistics.
+Battle Stages: The fighting arenas, each with a timer and linked stages.
+The player uses MUGEN to select characters and battle stages, and the game mode controls how the match is played. The engine processes character stats and stage conditions to deliver the gameplay experience.
 
