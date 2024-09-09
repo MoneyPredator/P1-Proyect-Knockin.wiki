@@ -42,7 +42,7 @@ This diagram shows how a 2D fighting game works, like in MUGEN. Here’s a simpl
 
 * Battle Stage: The arena where the fight happens. It has a timer, invisible barriers (colliders), an optional hidden surprise (Easter egg), and a background.
 
-MUGEN: The game engine that holds all the characters and battle stages, as well as different game modes.
+* MUGEN: The game engine that holds all the characters and battle stages, as well as different game modes.
 
 # High-Level Diagram
 ![image](https://github.com/user-attachments/assets/33fce261-1c37-4ff0-91aa-8883b480e2d0)
