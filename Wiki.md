@@ -24,6 +24,10 @@ Upload Knock In progress
 
 ### Guts from Berserk
 ![image](https://github.com/user-attachments/assets/6162f990-caae-4e58-adaa-762592afec5b)
+
+#### In Combat
+![image](https://github.com/user-attachments/assets/3b35fc32-e59a-40ad-9c79-9a5d64cc5d2d)
+
 ### MoonMan from McDonalds
 ![image](https://github.com/user-attachments/assets/f9333471-271d-433e-82ad-ae385589966c)
 
