@@ -5,9 +5,9 @@ We use the MOSCOW technique as we find it very easy and comprehensive, because t
 -- | -- | --
 M | US-01. Learn M.U.G.E.N | 1
 M | US-02. Choose the game's name | 1
-M | US-03. Look for charactera sprites | 1
+M | US-03. Look for character sprites | 1
 S | US-04. Create first battle stage| 1
-M | US-05. Create colissions | 2
+M | US-05. Create collisions | 2
 M | US-06. Create hitbox | 2
 S | US-07. Create the basic combo | 2
 S | US-08. Character sounds | 3
