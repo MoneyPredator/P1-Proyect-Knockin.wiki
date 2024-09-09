@@ -60,10 +60,15 @@ In MUGEN, there is no traditional database model like the one you would find in 
 Characters in MUGEN are stored as individual files and folders. Each character has its own folder within the chars directory, which includes:
 
 .def files: Define the character's properties, such as their name, animations, and stats.
+
 .sff files: Contain the character’s images (sprites).
+
 .air files: Store the animations of the character’s movements.
+
 .cmd files: Define control commands and special moves.
+
 .cns files: Configure the character's physical properties, like speed, strength, gravity, etc.
+
 .snd files: Store sound effects and the character’s voice.
 
 <h3>--- Stages<h3>
