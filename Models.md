@@ -31,5 +31,6 @@ M | US-20. Crear barra de carga para el combo especial | 3
 # Domain Model
 
 ![image](https://github.com/user-attachments/assets/cead4508-d675-4225-9849-50b164fe591a)
+<body>ola <body>
 
 # High-Level Diagram
