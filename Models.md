@@ -3,7 +3,7 @@ We use the MOSCOW technique as we find it very easy and comprehensive, because t
 # Moscow Technique
 Tecnica Moscouw | US | # Sprint
 -- | -- | --
-M | US-01. Lear M.U.G.E.N | 1
+M | US-01. Learn M.U.G.E.N | 1
 M | US-02. Choose the game's name | 1
 M | US-03. Look for charactera sprites | 1
 S | US-04. Create first battle stage| 1
