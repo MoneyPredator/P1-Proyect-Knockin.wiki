@@ -17,7 +17,7 @@ Dare to Knock In and show what you're made of!
         <a> Eren </a>
         <p>Attack On Titan</p>
         <br>
-          <img height="15px" src="https://github.com/user-attachments/assets/88d86444-5135-410c-9f3b-6833667930ed">
+          <img height="50" src="https://github.com/user-attachments/assets/88d86444-5135-410c-9f3b-6833667930ed">
       </td>
       <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/jhnns.png?s=150">
