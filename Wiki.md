@@ -9,18 +9,35 @@ Dare to Knock In and show what you're made of!
 
 ## Sneaks Peeks (Development)
 Upload Knock In progress
-### Possible Maps
+### Battle Stages
 
-#### Naruto
-![Uchiha Hideout](https://github.com/user-attachments/assets/6c053577-e576-40cf-b18e-40aef71fa973)
+#### The Eclipse From Berserk
+![image](https://github.com/user-attachments/assets/2bcf0efc-2528-4da3-882e-15e9dc289952)
 
-#### Slum Fight
-![Slums](https://github.com/user-attachments/assets/b8a628b0-2271-4b1f-a017-b58417757fcb)
+#### Cell Games From Dragon Ball Z
+![image](https://github.com/user-attachments/assets/57363b64-fe9f-408d-9e87-56cef3bd7760)
 
-#### Mario
-![Stages](https://github.com/user-attachments/assets/65feaf56-fd01-45ce-bdac-7da50e18c32e)
+#### Grecia From King of Fighters
+![image](https://github.com/user-attachments/assets/f45d7f21-07ae-4f12-ac7a-5f262c970399)
+
+#### Sans Stage From Undertale
+![image](https://github.com/user-attachments/assets/05fca9ef-fc2d-4ed3-96c3-ccff06100d56)
+
+#### Valley Of The End From Naruto
+![image](https://github.com/user-attachments/assets/c51c6bc0-781e-440d-b97b-ab90bc2317d4)
+
+#### Prision Roof From Attack On Titan
+![image](https://github.com/user-attachments/assets/777ef853-9024-4ad3-b4eb-66b23823164f)
+
+#### Grove Street From GTA: San Andreas
+![image](https://github.com/user-attachments/assets/ab7787fb-acbb-48d1-8584-70973eaabbfc)
+
+#### Sonson Froom Street Fighter
+![image](https://github.com/user-attachments/assets/9a20709b-9eff-4140-8d85-be53e3f6fa1c)
+
 
 ## Characters
+
 
 ### Guts from Berserk
 ![image](https://github.com/user-attachments/assets/6162f990-caae-4e58-adaa-762592afec5b)
