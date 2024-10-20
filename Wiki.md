@@ -44,9 +44,17 @@ Dare to Knock In and show what you're made of!
 ## Eren Jaeger & Titan Eren From Attack On Titan
 
 <div style="display: flex; align-items: center;">
-    <img src="https://github.com/user-attachments/assets/3635baf0-b4e1-45f2-88d9-a47188b7d091" alt="Eren" width="300" height="400" style="margin-right: 50px;">
-    <p style="margin-right: 50px;">Este es Eren Jaeger en su forma humana, un personaje clave en la serie "Attack on Titan". A la derecha, se encuentra su transformación en Titán, mostrando su poderosa forma de combate.</p>
-    <img src="https://github.com/user-attachments/assets/5de8a1fd-0e8c-462a-a043-468490a82e75" alt="Titan Eren" width="300" height="400">
+    <div style="margin-right: 20px;">
+        <img src="https://github.com/user-attachments/assets/3635baf0-b4e1-45f2-88d9-a47188b7d091" alt="Eren" width="300" height="400">
+        <p style="text-align: center;">Eren Jaeger en su forma humana</p>
+    </div>
+    <div style="margin-left: 20px; margin-right: 20px;">
+        <p>Este es Eren Jaeger en su forma humana, un personaje clave en la serie "Attack on Titan". A la derecha, se encuentra su transformación en Titán, mostrando su poderosa forma de combate.</p>
+    </div>
+    <div style="margin-left: 20px;">
+        <img src="https://github.com/user-attachments/assets/5de8a1fd-0e8c-462a-a043-468490a82e75" alt="Titan Eren" width="300" height="400">
+        <p style="text-align: center;">Eren en su forma de Titán</p>
+    </div>
 </div>
 
 
