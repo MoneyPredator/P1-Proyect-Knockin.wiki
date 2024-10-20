@@ -40,11 +40,11 @@ Dare to Knock In and show what you're made of!
 ## Guts from Berserk
 ![image](https://github.com/user-attachments/assets/6162f990-caae-4e58-adaa-762592afec5b)
 
-## Eren Jaeger
+## Eren Jaeger From Attack On Titan
 ![Eren](https://github.com/user-attachments/assets/3635baf0-b4e1-45f2-88d9-a47188b7d091)
-## MoonMan from McDonald's
-![image](https://github.com/user-attachments/assets/8b743d07-c66c-480f-b44a-e078acd20953)
 
+## Rugal From King Of Fighters
+![Rugal](https://github.com/user-attachments/assets/06033981-f76c-4b97-a6d6-2c368adb138d)
 ## In Combat
 ![image](https://github.com/user-attachments/assets/1b2ea6bf-e1a6-4a0b-bc0b-6584d50991f3)
 
