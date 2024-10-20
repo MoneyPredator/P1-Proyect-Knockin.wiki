@@ -6,28 +6,39 @@ Knock In allows you to choose from a variety of unique characters, each with the
 
 Dare to Knock In and show what you're made of!
 
-# Characters
+## Characters
 
+<div style="display: flex; justify-content: space-around; flex-wrap: wrap;">
 
-## Guts from Berserk
-![image](https://github.com/user-attachments/assets/6162f990-caae-4e58-adaa-762592afec5b)
+    <div style="text-align: center; width: 200px; margin: 20px; border: 1px solid #ccc; padding: 10px; background-color: #1e1e1e;">
+        <img src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421" alt="Eren" style="width: 100%; height: auto;">
+        <h3 style="color: #00f;">Eren/h3>
+        <p>Categoría o Rol</p>
+        <p>Descripción breve</p>
+    </div>
 
+    <div style="text-align: center; width: 200px; margin: 20px; border: 1px solid #ccc; padding: 10px; background-color: #1e1e1e;">
+        <img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt="Rugal" style="width: 100%; height: auto;">
+        <h3 style="color: #00f;">Rugal</h3>
+        <p>Categoría o Rol</p>
+        <p>Descripción breve</p>
+    </div>
 
-## Eren Jaeger & Titan Eren From Attack On Titan 
+    <div style="text-align: center; width: 200px; margin: 20px; border: 1px solid #ccc; padding: 10px; background-color: #1e1e1e;">
+        <img src="URL_DE_TU_IMAGEN_3" alt="Personaje 3" style="width: 100%; height: auto;">
+        <h3 style="color: #00f;">Nombre del Personaje 3</h3>
+        <p>Categoría o Rol</p>
+        <p>Descripción breve</p>
+    </div>
 
-<div style="display: flex; align-items: center;">
-    <img src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421" alt="Eren" width="300" height="400" style="margin-right: 50px;">
-    <img src="https://github.com/user-attachments/assets/061d840f-99ba-4e5e-aa15-43667df3179a" alt="Eren T" width="300" height="400" style="margin-left: 50px;">
+    <div style="text-align: center; width: 200px; margin: 20px; border: 1px solid #ccc; padding: 10px; background-color: #1e1e1e;">
+        <img src="URL_DE_TU_IMAGEN_4" alt="Personaje 4" style="width: 100%; height: auto;">
+        <h3 style="color: #00f;">Nombre del Personaje 4</h3>
+        <p>Categoría o Rol</p>
+        <p>Descripción breve</p>
+    </div>
+
 </div>
-
-# Rugal From King Of Fighters
-<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
-
-## CJ From GTA: San Andreas
-<img src="https://github.com/user-attachments/assets/470aad94-42ec-44b1-a5cd-cb12aaebe903" alt= "cj" width = "303" height="400">
-
-## Broly From Dragon Ball Z
-<img src="https://github.com/user-attachments/assets/60fe3ae1-939f-48c9-a2b0-c470df42fb6e" alt= "Broly" width = "303" height="400">
 ##
 <img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
 ##
