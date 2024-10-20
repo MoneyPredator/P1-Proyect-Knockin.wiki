@@ -1,4 +1,4 @@
-## Knock In – the fighting game that redefines 2D competition!
+# Knock In – the fighting game that redefines 2D competition!
 
 If you're a true fighting game enthusiast, Knock In is the experience you've been waiting for. This is a pixelated fighting game, designed for PC, that tests your skill in deathmatch battles against relentless opponents. Forget about boring pay-to-win games; here, victory is earned through skill, not your wallet.
 
@@ -7,11 +7,11 @@ Knock In allows you to choose from a variety of unique characters, each with the
 Dare to Knock In and show what you're made of!
 
 
-## Sneaks Peeks (Development)
+# Sneaks Peeks (Development)
 Upload Knock In progress
 ### Battle Stages
 
-#### The Eclipse From Berserk
+## The Eclipse From Berserk
 ![image](https://github.com/user-attachments/assets/2bcf0efc-2528-4da3-882e-15e9dc289952)
 
 #### Cell Games From Dragon Ball Z
@@ -20,23 +20,23 @@ Upload Knock In progress
 #### Grecia From King of Fighters
 ![image](https://github.com/user-attachments/assets/f45d7f21-07ae-4f12-ac7a-5f262c970399)
 
-#### Sans Stage From Undertale
+## Sans Stage From Undertale
 ![image](https://github.com/user-attachments/assets/05fca9ef-fc2d-4ed3-96c3-ccff06100d56)
 
-#### Valley Of The End From Naruto
+## Valley Of The End From Naruto
 ![image](https://github.com/user-attachments/assets/c51c6bc0-781e-440d-b97b-ab90bc2317d4)
 
-#### Prision Roof From Attack On Titan
+## Prision Roof From Attack On Titan
 ![image](https://github.com/user-attachments/assets/777ef853-9024-4ad3-b4eb-66b23823164f)
 
-#### Grove Street From GTA: San Andreas
+## Grove Street From GTA: San Andreas
 ![image](https://github.com/user-attachments/assets/ab7787fb-acbb-48d1-8584-70973eaabbfc)
 
-#### Sonson Froom Street Fighter
+## Sonson Froom Street Fighter
 ![image](https://github.com/user-attachments/assets/9a20709b-9eff-4140-8d85-be53e3f6fa1c)
 
 
-## Characters
+# Characters
 
 
 ### Guts from Berserk
