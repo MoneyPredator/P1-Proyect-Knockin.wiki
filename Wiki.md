@@ -20,12 +20,13 @@ Dare to Knock In and show what you're made of!
     <img src="https://github.com/user-attachments/assets/061d840f-99ba-4e5e-aa15-43667df3179a" alt="Eren T" width="300" height="400" style="margin-left: 50px;">
 </div>
 
+# Rugal From King Of Fighters
+<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
 
-
-##CJ From GTA: San Andreas
+## CJ From GTA: San Andreas
 <img src="https://github.com/user-attachments/assets/470aad94-42ec-44b1-a5cd-cb12aaebe903" alt= "cj" width = "303" height="400">
 
-##Broly From Dragon Ball Z
+## Broly From Dragon Ball Z
 <img src="https://github.com/user-attachments/assets/60fe3ae1-939f-48c9-a2b0-c470df42fb6e" alt= "Broly" width = "303" height="400">
 ##
 <img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
