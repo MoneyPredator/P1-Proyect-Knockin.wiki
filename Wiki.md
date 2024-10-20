@@ -44,7 +44,7 @@ Dare to Knock In and show what you're made of!
 ## Eren Jaeger & Titan Eren From Attack On Titan 
 
 <div style="display: flex; align-items: center;">
-    <img src="https://github.com/user-attachments/assets/3635baf0-b4e1-45f2-88d9-a47188b7d091" alt="Eren" width="300" height="500" style="margin-right: 50px;">
+    <img src="https://github.com/user-attachments/assets/3635baf0-b4e1-45f2-88d9-a47188b7d091" alt="Eren" width="300" height="400" style="margin-right: 50px;">
     <img src="https://github.com/user-attachments/assets/061d840f-99ba-4e5e-aa15-43667df3179a" alt="Eren T" width="300" height="400" style="margin-left: 50px;">
 </div>
 
