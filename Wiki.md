@@ -20,7 +20,7 @@ Dare to Knock In and show what you're made of!
     <img src="https://github.com/user-attachments/assets/061d840f-99ba-4e5e-aa15-43667df3179a" alt="Eren T" width="300" height="400" style="margin-left: 50px;">
 </div>
 
-## Rugal From King Of Fighters
+# Rugal From King Of Fighters
 <img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
 
 ##CJ From GTA: San Andreas
