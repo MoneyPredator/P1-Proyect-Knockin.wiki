@@ -41,12 +41,14 @@ Dare to Knock In and show what you're made of!
 ![image](https://github.com/user-attachments/assets/6162f990-caae-4e58-adaa-762592afec5b)
 
 
-## Eren Jaeger & Titan Eren From Attack On Titan 
+## Eren Jaeger & Titan Eren From Attack On Titan
 
 <div style="display: flex; align-items: center;">
-    <img src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421" alt="Eren" width="300" height="400" style="margin-right: 50px;">
-    <img src="https://github.com/user-attachments/assets/061d840f-99ba-4e5e-aa15-43667df3179a" alt="Eren T" width="300" height="400" style="margin-left: 50px;">
+    <img src="https://github.com/user-attachments/assets/3635baf0-b4e1-45f2-88d9-a47188b7d091" alt="Eren" width="300" height="400" style="margin-right: 50px;">
+    <p style="margin-right: 50px;">Este es Eren Jaeger en su forma humana, un personaje clave en la serie "Attack on Titan". A la derecha, se encuentra su transformación en Titán, mostrando su poderosa forma de combate.</p>
+    <img src="https://github.com/user-attachments/assets/5de8a1fd-0e8c-462a-a043-468490a82e75" alt="Titan Eren" width="300" height="400">
 </div>
+
 
 
 
