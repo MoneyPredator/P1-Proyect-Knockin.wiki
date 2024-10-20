@@ -14,7 +14,7 @@ Dare to Knock In and show what you're made of!
       <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421">
         <br>
-        <a style="font-size: 24px; font-family: Arial, sans-serif; margin-right: 10px;">Eren</a>
+        <b>Eren</b>
         <br>
         <br>
            <img height="100" src="https://github.com/user-attachments/assets/d0aab971-dae8-43f9-8854-9502b05ae0ea" >
