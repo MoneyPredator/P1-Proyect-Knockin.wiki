@@ -16,7 +16,6 @@ Dare to Knock In and show what you're made of!
         <br>
         <h3>Eren</h3>
         <br>
-        <br>
            <img height="100"  src="https://github.com/user-attachments/assets/d0aab971-dae8-43f9-8854-9502b05ae0ea" >
       </td>
       <td align="center" valign="top">
