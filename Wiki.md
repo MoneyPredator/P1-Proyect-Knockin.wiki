@@ -46,7 +46,7 @@ Dare to Knock In and show what you're made of!
 
 
 ## Rugal From King Of Fighters
-<img src="https://github.com/user-attachments/assets/06033981-f76c-4b97-a6d6-2c368adb138d" alt="Rugal" width="300" height="400 >
+<img src="![Rugal](https://github.com/user-attachments/assets/1dbb879e-c0b8-453c-b7de-853dbab3431b)" alt="Rugal" width="300" height="400 >
 
 ## In Combat
 ![image](https://github.com/user-attachments/assets/1b2ea6bf-e1a6-4a0b-bc0b-6584d50991f3)
