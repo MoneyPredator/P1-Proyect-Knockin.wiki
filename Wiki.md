@@ -14,9 +14,9 @@ Dare to Knock In and show what you're made of!
       <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421">
         <br>
-         <a style="font-size: 24px; font-family: Arial, sans-serif; margin-right: 10px;">Eren</a>
-         <a style="font-size: 18px; margin-right: 10px;">Saga:</a>
-           <img height="100" src="https://github.com/user-attachments/assets/88d86444-5135-410c-9f3b-6833667930e" alt="Saga">d">
+        <a style="font-size: 24px; font-family: Arial, sans-serif; margin-right: 10px;">Eren</a>
+        <a style="font-size: 18px; margin-right: 10px;">Saga:</a>
+           <img height="100" src="https://github.com/user-attachments/assets/88d86444-5135-410c-9f3b-6833667930e" alt="Saga">
       </td>
       <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/jhnns.png?s=150">
