@@ -12,7 +12,7 @@ Dare to Knock In and show what you're made of!
   <tbody>
     <tr>
       <td align="center" valign="top">
-        <img width="150" height="150" src="https://github.com/sokra.png?s=150">
+        <img width="150" height="150" src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421">
         <br>
         <a> Eren </a>
         <p>Attack On Titan</p>
