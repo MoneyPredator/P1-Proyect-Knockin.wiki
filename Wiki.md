@@ -41,12 +41,13 @@ Dare to Knock In and show what you're made of!
 ![image](https://github.com/user-attachments/assets/6162f990-caae-4e58-adaa-762592afec5b)
 
 
-## Eren Jaeger From Attack On Titan
-<img src="https://github.com/user-attachments/assets/3635baf0-b4e1-45f2-88d9-a47188b7d091" alt="Eren" width="300" height="500">
+## Eren Jaeger From Attack On Titan y Rugal From King Of Fighters
 
+<div style="display: flex; align-items: center;">
+    <img src="https://github.com/user-attachments/assets/3635baf0-b4e1-45f2-88d9-a47188b7d091" alt="Eren" width="300" height="400">
+    <img src="https://github.com/user-attachments/assets/5de8a1fd-0e8c-462a-a043-468490a82e75" alt="Rugal" width="300" height="400">
+</div>
 
-## Rugal From King Of Fighters
-<img src="https://github.com/user-attachments/assets/5de8a1fd-0e8c-462a-a043-468490a82e75" alt="Rugal" width="400" height="400">
 
 ## In Combat
 ![image](https://github.com/user-attachments/assets/1b2ea6bf-e1a6-4a0b-bc0b-6584d50991f3)
