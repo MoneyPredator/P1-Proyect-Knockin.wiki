@@ -12,7 +12,7 @@ Dare to Knock In and show what you're made of!
   <tbody>
     <tr>
       <td align="center" valign="top">
-        <img width="150" height="150" src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421">
         <br>
         <a> Eren </a>
         <p>Attack On Titan</p>
@@ -20,7 +20,7 @@ Dare to Knock In and show what you're made of!
         <p>Founder of webpack</p>
       </td>
       <td align="center" valign="top">
-        <img width="150" height="150" src="https://github.com/jhnns.png?s=150">
+        <img width="250" height="250" src="https://github.com/jhnns.png?s=150">
         <br>
         <a href="https://github.com/jhnns">Johannes Ewald</a>
         <p>Loaders &amp; Plugins</p>
@@ -28,7 +28,7 @@ Dare to Knock In and show what you're made of!
         <p>Early adopter of webpack</p>
       </td>
       <td align="center" width="20%" valign="top">
-        <img width="150" height="150" src="https://github.com/TheLarkInn.png?s=150">
+        <img width="250" height="250" src="https://github.com/TheLarkInn.png?s=150">
         <br>
         <a href="https://github.com/TheLarkInn">Sean T. Larkin</a>
         <p>Public Relations</p>
@@ -36,7 +36,7 @@ Dare to Knock In and show what you're made of!
         <p>Founder of the core team</p>
       </td>
       <td align="center" valign="top">
-        <img width="150" height="150" src="https://github.com/spacek33z.png?s=150">
+        <img width="250" height="250" src="https://github.com/spacek33z.png?s=150">
         <br>
         <a href="https://github.com/spacek33z">Kees Kluskens</a>
         <p>Development</p>
