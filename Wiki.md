@@ -16,9 +16,8 @@ Dare to Knock In and show what you're made of!
         <br>
         <h3>Eren</h3>
         <br>
-        <a>From</a>
         <br>
-           <img height="100" src="https://github.com/user-attachments/assets/d0aab971-dae8-43f9-8854-9502b05ae0ea" >
+           <img height="100" width="100" src="https://github.com/user-attachments/assets/d0aab971-dae8-43f9-8854-9502b05ae0ea" >
       </td>
       <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/jhnns.png?s=150">
