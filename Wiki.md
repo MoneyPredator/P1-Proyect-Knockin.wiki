@@ -8,37 +8,48 @@ Dare to Knock In and show what you're made of!
 
 ## Characters
 
-<div style="display: flex; justify-content: space-around; flex-wrap: wrap;">
-
-    <div style="text-align: center; width: 200px; margin: 20px; border: 1px solid #ccc; padding: 10px; background-color: #1e1e1e;">
-        <img src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421" alt="Eren" style="width: 100%; height: auto;">
-        <h3 style="color: #00f;">Eren/h3>
-        <p>Categoría o Rol</p>
-        <p>Descripción breve</p>
-    </div>
-
-    <div style="text-align: center; width: 200px; margin: 20px; border: 1px solid #ccc; padding: 10px; background-color: #1e1e1e;">
-        <img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt="Rugal" style="width: 100%; height: auto;">
-        <h3 style="color: #00f;">Rugal</h3>
-        <p>Categoría o Rol</p>
-        <p>Descripción breve</p>
-    </div>
-
-    <div style="text-align: center; width: 200px; margin: 20px; border: 1px solid #ccc; padding: 10px; background-color: #1e1e1e;">
-        <img src="URL_DE_TU_IMAGEN_3" alt="Personaje 3" style="width: 100%; height: auto;">
-        <h3 style="color: #00f;">Nombre del Personaje 3</h3>
-        <p>Categoría o Rol</p>
-        <p>Descripción breve</p>
-    </div>
-
-    <div style="text-align: center; width: 200px; margin: 20px; border: 1px solid #ccc; padding: 10px; background-color: #1e1e1e;">
-        <img src="URL_DE_TU_IMAGEN_4" alt="Personaje 4" style="width: 100%; height: auto;">
-        <h3 style="color: #00f;">Nombre del Personaje 4</h3>
-        <p>Categoría o Rol</p>
-        <p>Descripción breve</p>
-    </div>
-
-</div>
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top">
+        <img width="150" height="150" src="https://github.com/sokra.png?s=150">
+        <br>
+        <a> Eren </a>
+        <p>Attack On Titan</p>
+        <br>
+        <p>Founder of webpack</p>
+      </td>
+      <td align="center" valign="top">
+        <img width="150" height="150" src="https://github.com/jhnns.png?s=150">
+        <br>
+        <a href="https://github.com/jhnns">Johannes Ewald</a>
+        <p>Loaders &amp; Plugins</p>
+        <br>
+        <p>Early adopter of webpack</p>
+      </td>
+      <td align="center" width="20%" valign="top">
+        <img width="150" height="150" src="https://github.com/TheLarkInn.png?s=150">
+        <br>
+        <a href="https://github.com/TheLarkInn">Sean T. Larkin</a>
+        <p>Public Relations</p>
+        <br>
+        <p>Founder of the core team</p>
+      </td>
+      <td align="center" valign="top">
+        <img width="150" height="150" src="https://github.com/spacek33z.png?s=150">
+        <br>
+        <a href="https://github.com/spacek33z">Kees Kluskens</a>
+        <p>Development</p>
+        <br>
+        <p>Sponsor</p>
+        <a href="https://codeyellow.nl/">
+          <img height="15px" src="https://cloud.githubusercontent.com/assets/1365881/20286583/ad62eb04-aac7-11e6-9c14-a0fef35b9b56.png">
+        </a>
+		<br>
+      </td>
+     </tr>
+  </tbody>
+</table>
 ##
 <img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
 ##
