@@ -6,6 +6,43 @@ Knock In allows you to choose from a variety of unique characters, each with the
 
 Dare to Knock In and show what you're made of!
 
+# Characters
+
+
+## Guts from Berserk
+![image](https://github.com/user-attachments/assets/6162f990-caae-4e58-adaa-762592afec5b)
+
+
+## Eren Jaeger & Titan Eren From Attack On Titan 
+
+<div style="display: flex; align-items: center;">
+    <img src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421" alt="Eren" width="300" height="400" style="margin-right: 50px;">
+    <img src="https://github.com/user-attachments/assets/061d840f-99ba-4e5e-aa15-43667df3179a" alt="Eren T" width="300" height="400" style="margin-left: 50px;">
+</div>
+
+## Rugal From King Of Fighters
+<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
+
+##CJ From GTA: San Andreas
+<img src="https://github.com/user-attachments/assets/470aad94-42ec-44b1-a5cd-cb12aaebe903" alt= "cj" width = "303" height="400">
+
+##Broly From Dragon Ball Z
+<img src="https://github.com/user-attachments/assets/60fe3ae1-939f-48c9-a2b0-c470df42fb6e" alt= "Broly" width = "303" height="400">
+##
+<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
+##
+<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
+##
+<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
+##
+<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
+##
+<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
+##
+<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
+##
+<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
+
 
 # Battle Stages
 
@@ -34,22 +71,3 @@ Dare to Knock In and show what you're made of!
 ![image](https://github.com/user-attachments/assets/9a20709b-9eff-4140-8d85-be53e3f6fa1c)
 
 
-# Characters
-
-
-## Guts from Berserk
-![image](https://github.com/user-attachments/assets/6162f990-caae-4e58-adaa-762592afec5b)
-
-
-## Eren Jaeger & Titan Eren From Attack On Titan 
-
-<div style="display: flex; align-items: center;">
-    <img src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421" alt="Eren" width="300" height="400" style="margin-right: 50px;">
-    <img src="https://github.com/user-attachments/assets/061d840f-99ba-4e5e-aa15-43667df3179a" alt="Eren T" width="300" height="400" style="margin-left: 50px;">
-</div>
-
-
-
-
-## Rugal From King Of Fighters
-<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
