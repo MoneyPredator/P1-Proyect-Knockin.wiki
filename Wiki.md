@@ -7,17 +7,15 @@ Knock In allows you to choose from a variety of unique characters, each with the
 Dare to Knock In and show what you're made of!
 
 
-# Sneaks Peeks (Development)
-Upload Knock In progress
-### Battle Stages
+# Battle Stages
 
 ## The Eclipse From Berserk
 ![image](https://github.com/user-attachments/assets/2bcf0efc-2528-4da3-882e-15e9dc289952)
 
-#### Cell Games From Dragon Ball Z
+## Cell Games From Dragon Ball Z
 ![image](https://github.com/user-attachments/assets/57363b64-fe9f-408d-9e87-56cef3bd7760)
 
-#### Grecia From King of Fighters
+## Grecia From King of Fighters
 ![image](https://github.com/user-attachments/assets/f45d7f21-07ae-4f12-ac7a-5f262c970399)
 
 ## Sans Stage From Undertale
@@ -39,15 +37,15 @@ Upload Knock In progress
 # Characters
 
 
-### Guts from Berserk
+## Guts from Berserk
 ![image](https://github.com/user-attachments/assets/6162f990-caae-4e58-adaa-762592afec5b)
 
-### In Combat
+## In Combat
 ![image](https://github.com/user-attachments/assets/3b35fc32-e59a-40ad-9c79-9a5d64cc5d2d)
 
-### MoonMan from McDonald's
+## MoonMan from McDonald's
 ![image](https://github.com/user-attachments/assets/8b743d07-c66c-480f-b44a-e078acd20953)
 
-### In Combat
+## In Combat
 ![image](https://github.com/user-attachments/assets/1b2ea6bf-e1a6-4a0b-bc0b-6584d50991f3)
 
