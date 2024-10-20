@@ -15,7 +15,6 @@ Dare to Knock In and show what you're made of!
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421">
         <br>
         <a> Eren </a>
-        <br>
         <a>Saga:</a>
           <img height="100" src="https://github.com/user-attachments/assets/88d86444-5135-410c-9f3b-6833667930ed">
       </td>
