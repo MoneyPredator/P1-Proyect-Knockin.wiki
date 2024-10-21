@@ -37,7 +37,7 @@ Dare to Knock In and show what you're made of!
         <br>
         <h3>Rugal</h3>
         <br>
-          <img height="100" src="https://es.m.wikipedia.org/wiki/Archivo:Logo_King_of_Fighters.png">
+          <img height="100" src="https://github.com/user-attachments/assets/6f991948-1ded-4301-9d7c-29e01ed1c04a">
         </a>
 		<br>
       </td>
