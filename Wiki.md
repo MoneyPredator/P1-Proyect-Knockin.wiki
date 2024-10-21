@@ -69,12 +69,55 @@ Dare to Knock In and show what you're made of!
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/5767bd7f-de97-411e-b283-df1c02b99f05">
       <td align="center" valign="top" style="width: 25%;">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/8fc6ef84-e83b-4286-9149-cc38c71b0249">
+        <br>
+        <h3>Kratos</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/4a11287f-8d96-4cce-99ce-f545f7730cda">
+      </td>
+      <td align="center" valign="top" style="width: 25%;">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/725aeac5-6c8d-42e0-833a-84f5f6381b6d">
+        <br>
+        <h3>Chun Li</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/8fca90ce-230a-4d66-8218-70d97a59df65">
+      </td>
+      <td align="center" valign="top" style="width: 25%;">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/f1dd8471-2ead-4a98-8fae-640430a76666">
+        <br>
+        <h3>Donald Mc</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/384de191-ae48-4324-b0bb-221aec8c2911">
+      </td>
+      <td align="center" valign="top" style="width: 25%;">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/203578cd-3b83-4ae4-8c6f-e444ba8b8a49">
+        <br>
+        <h3>Don Ramon</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/31d01792-2fdd-4b66-96d4-5bbe70264be2">
+      </td>
+      <td align="center" valign="top" style="width: 25%;">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/7e88e7a7-895c-4bb8-9195-5d9038d83560">
+        <br>
+        <h3>Homero</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/4fc499f2-afa1-4ace-a6d3-be952fe298f9">
+      </td>
+      <td align="center" valign="top" style="width: 25%;">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7e88e7a7-895c-4bb8-9195-5d9038d83560">
         <br>
         <h3>Yuhiro Hanma</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/04f5b3a2-9f6b-484b-b428-4c8e6bce53c2">
       </td>
+      <td align="center" valign="top" style="width: 25%;">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/9841289a-cd81-4d83-a150-f4220efd4a7b">
+        <br>
+        <h3>MoonMan</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/4edf5bfc-50cf-415d-a1a0-4fb7d4919b60">
+      </td>
+
     </tr>
   </tbody>
 </table>
