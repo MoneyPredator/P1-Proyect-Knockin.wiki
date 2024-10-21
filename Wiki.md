@@ -139,23 +139,6 @@ Dare to Knock In and show what you're made of!
 </table>
 
 
-
-##
-<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
-##
-<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
-##
-<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
-##
-<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
-##
-<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
-##
-<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
-##
-<img src="https://github.com/user-attachments/assets/2364c797-c80b-40b0-b94d-4327cdb42e23" alt= "Rugal" width = "303" height="400">
-
-
 # Battle Stages
 
 ## The Eclipse From Berserk
