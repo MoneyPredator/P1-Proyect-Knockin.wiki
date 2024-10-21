@@ -25,13 +25,12 @@ Dare to Knock In and show what you're made of!
         <br>
            <img height="100"  src="https://github.com/user-attachments/assets/59e05d83-0c5e-4529-8a53-52552db01b06" >
       </td>
-      <td align="center" width="20%" valign="top">
-        <img width="250" height="250" src="https://github.com/TheLarkInn.png?s=150">
+      <td align="center"  valign="top">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/ffe5a367-a858-4140-b40f-7de06011ef06">
         <br>
-        <h3>Broly</h3>
-        <p>Public Relations</p>
+        <h3>Carl Johnson (CJ)</h3>
         <br>
-        <p>Founder of the core team</p>
+           <img height="100"  src="https://github.com/user-attachments/assets/ef33f6c5-ca00-4d20-a20c-72ac69c5576a" >
       </td>
       <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/spacek33z.png?s=150">
