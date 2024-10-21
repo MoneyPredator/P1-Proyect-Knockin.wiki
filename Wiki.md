@@ -96,21 +96,21 @@ Dare to Knock In and show what you're made of!
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/31d01792-2fdd-4b66-96d4-5bbe70264be2">
       </td>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top" style="width: 100%;">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7e88e7a7-895c-4bb8-9195-5d9038d83560">
         <br>
         <h3>Homero</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/4fc499f2-afa1-4ace-a6d3-be952fe298f9">
       </td>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top" style="width: 100%;">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7e88e7a7-895c-4bb8-9195-5d9038d83560">
         <br>
         <h3>Yuhiro Hanma</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/04f5b3a2-9f6b-484b-b428-4c8e6bce53c2">
       </td>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top" style="width: 100%;">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/9841289a-cd81-4d83-a150-f4220efd4a7b">
         <br>
         <h3>MoonMan</h3>
