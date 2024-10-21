@@ -70,7 +70,7 @@ Dare to Knock In and show what you're made of!
         <img height="100" src="https://github.com/user-attachments/assets/04f5b3a2-9f6b-484b-b428-4c8e6bce53c2">
       </td>
       <td align="center" valign="top">
-        <img width="250" height="250" src="https://github.com/user-attachments/assets/44ee56fe-ebf1-4137-8677-b47ba284d0a9">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/2c2d4fe4-3e3c-48da-bc5f-8b8a12e99fdd">
         <br>
         <h3>Naruto Sage</h3>
         <br>
