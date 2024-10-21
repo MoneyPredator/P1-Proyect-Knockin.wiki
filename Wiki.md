@@ -11,7 +11,7 @@ Dare to Knock In and show what you're made of!
 <table>
   <tbody>
     <tr>
-      <td align="center" valign="top">
+      <table style="width: 100%; table-layout: fixed;">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421">
         <br>
         <h3>Eren Jaeger</h3>
