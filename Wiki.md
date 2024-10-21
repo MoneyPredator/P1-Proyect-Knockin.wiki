@@ -11,28 +11,28 @@ Dare to Knock In and show what you're made of!
 <table style="width: 100%; table-layout: fixed;">
   <tbody>
     <tr>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top" >
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421">
         <br>
         <h3>Eren Jaeger</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/d0aab971-dae8-43f9-8854-9502b05ae0ea">
       </td>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/d4be5536-e02b-4bdb-a488-bdbc4ecfdc81">
         <br>
         <h3>Broly</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/59e05d83-0c5e-4529-8a53-52552db01b06">
       </td>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/ffe5a367-a858-4140-b40f-7de06011ef06">
         <br>
         <h3>Carl Johnson (CJ)</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/ef33f6c5-ca00-4d20-a20c-72ac69c5576a">
       </td>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/613ea0f3-d434-4e4d-9423-67523047e5f2">
         <br>
         <h3>Rugal</h3>
@@ -41,21 +41,21 @@ Dare to Knock In and show what you're made of!
       </td>
     </tr>
     <tr>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top" >
         <img width="250" height="250" src="https://github.com/user-attachments/assets/369fb362-4c74-426f-b38a-c1c188a03bbf">
         <br>
         <h3>Guts</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/c5c27a89-28f4-4a3e-8d59-0c0ecb69833c">
       </td>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top" >
         <img width="250" height="250" src="https://github.com/user-attachments/assets/a76b136f-bea7-4817-84eb-fbbe0c36a99f">
         <br>
         <h3>Sans</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/695b46dd-c497-4e1e-83e1-0125611475f0">
       </td>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top" >
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7e88e7a7-895c-4bb8-9195-5d9038d83560">
         <br>
         <h3>Yuhiro Hanma</h3>
