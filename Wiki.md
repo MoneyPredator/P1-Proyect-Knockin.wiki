@@ -8,10 +8,11 @@ Dare to Knock In and show what you're made of!
 
 ## Characters
 
+<!-- Primera tabla -->
 <table style="width: 100%; table-layout: fixed;">
   <tbody>
     <tr>
-      <td align="center" valign="top" >
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7d03e34e-f261-4e1a-898f-4ee3c9860421">
         <br>
         <h3>Eren Jaeger</h3>
@@ -40,77 +41,100 @@ Dare to Knock In and show what you're made of!
         <img height="100" src="https://github.com/user-attachments/assets/6f991948-1ded-4301-9d7c-29e01ed1c04a">
       </td>
     </tr>
+  </tbody>
+</table>
+
+<!-- Segunda tabla -->
+<table style="width: 100%; table-layout: fixed;">
+  <tbody>
     <tr>
-      <td align="center" valign="top" >
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/369fb362-4c74-426f-b38a-c1c188a03bbf">
         <br>
         <h3>Guts</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/c5c27a89-28f4-4a3e-8d59-0c0ecb69833c">
       </td>
-      <td align="center" valign="top" >
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/a76b136f-bea7-4817-84eb-fbbe0c36a99f">
         <br>
         <h3>Sans</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/695b46dd-c497-4e1e-83e1-0125611475f0">
       </td>
-      <td align="center" valign="top" >
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7e88e7a7-895c-4bb8-9195-5d9038d83560">
         <br>
         <h3>Yuhiro Hanma</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/04f5b3a2-9f6b-484b-b428-4c8e6bce53c2">
       </td>
-      <td align="center" valign="top" style="width: 100%;">
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/44ee56fe-ebf1-4137-8677-b47ba284d0a9">
         <br>
         <h3>Naruto Sage</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/5767bd7f-de97-411e-b283-df1c02b99f05">
-      <td align="center" valign="top" style="width: 25%;">
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Tercera tabla -->
+<table style="width: 100%; table-layout: fixed;">
+  <tbody>
+    <tr>
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/8fc6ef84-e83b-4286-9149-cc38c71b0249">
         <br>
         <h3>Kratos</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/4a11287f-8d96-4cce-99ce-f545f7730cda">
       </td>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/725aeac5-6c8d-42e0-833a-84f5f6381b6d">
         <br>
         <h3>Chun Li</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/8fca90ce-230a-4d66-8218-70d97a59df65">
       </td>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/f1dd8471-2ead-4a98-8fae-640430a76666">
         <br>
         <h3>Donald Mc</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/384de191-ae48-4324-b0bb-221aec8c2911">
       </td>
-      <td align="center" valign="top" style="width: 25%;">
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/203578cd-3b83-4ae4-8c6f-e444ba8b8a49">
         <br>
         <h3>Don Ramon</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/31d01792-2fdd-4b66-96d4-5bbe70264be2">
       </td>
-      <td align="center" valign="top" style="width: 100%;">
+    </tr>
+  </tbody>
+</table>
+
+<!-- Cuarta tabla -->
+<table style="width: 100%; table-layout: fixed;">
+  <tbody>
+    <tr>
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7e88e7a7-895c-4bb8-9195-5d9038d83560">
         <br>
         <h3>Homero</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/4fc499f2-afa1-4ace-a6d3-be952fe298f9">
       </td>
-      <td align="center" valign="top" style="width: 100%;">
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/7e88e7a7-895c-4bb8-9195-5d9038d83560">
         <br>
         <h3>Yuhiro Hanma</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/04f5b3a2-9f6b-484b-b428-4c8e6bce53c2">
       </td>
-      <td align="center" valign="top" style="width: 100;">
+      <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/9841289a-cd81-4d83-a150-f4220efd4a7b">
         <br>
         <h3>MoonMan</h3>
@@ -120,6 +144,7 @@ Dare to Knock In and show what you're made of!
     </tr>
   </tbody>
 </table>
+
 
 
 ##
