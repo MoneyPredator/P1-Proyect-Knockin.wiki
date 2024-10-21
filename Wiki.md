@@ -33,14 +33,11 @@ Dare to Knock In and show what you're made of!
            <img height="100"  src="https://github.com/user-attachments/assets/ef33f6c5-ca00-4d20-a20c-72ac69c5576a" >
       </td>
       <td align="center" valign="top">
-        <img width="250" height="250" src="https://github.com/spacek33z.png?s=150">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/613ea0f3-d434-4e4d-9423-67523047e5f2">
         <br>
-        <h3>Broly</h3>
-        <p>Development</p>
+        <h3>Rugal</h3>
         <br>
-        <p>Sponsor</p>
-        <a href="https://codeyellow.nl/">
-          <img height="15px" src="https://cloud.githubusercontent.com/assets/1365881/20286583/ad62eb04-aac7-11e6-9c14-a0fef35b9b56.png">
+          <img height="100" src="https://es.m.wikipedia.org/wiki/Archivo:Logo_King_of_Fighters.png">
         </a>
 		<br>
       </td>
