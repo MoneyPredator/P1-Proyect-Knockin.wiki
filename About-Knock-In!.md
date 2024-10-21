@@ -101,7 +101,7 @@ Dare to Knock In and show what you're made of!
       <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/f1dd8471-2ead-4a98-8fae-640430a76666">
         <br>
-        <h3>Donald Mc</h3>
+        <h3>Ronald Mc</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/384de191-ae48-4324-b0bb-221aec8c2911">
       </td>
