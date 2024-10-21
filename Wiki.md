@@ -121,7 +121,7 @@ Dare to Knock In and show what you're made of!
   <tbody>
     <tr>
       <td align="center" valign="top">
-        <img width="250" height="250" src="https://github.com/user-attachments/assets/13109a41-e74b-496a-84f5-ba569a3c4ac4">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/15d7b18f-8678-4d45-9cd4-ee2560fcef80">
         <br>
         <h3>Homero</h3>
         <br>
