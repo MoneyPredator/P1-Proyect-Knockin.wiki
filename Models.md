@@ -102,10 +102,5 @@ M.U.G.E.N: The core game engine that connects everything:
 Battle Stages: The fighting arenas, each with a timer and linked stages.
 The player uses MUGEN to select characters and battle stages, and the game mode controls how the match is played. The engine processes character stats and stage conditions to deliver the gameplay experience.
 
-#Mockup
-![image](https://github.com/user-attachments/assets/05c889ca-bb71-461d-9cae-9afad471abc9)
-![image](https://github.com/user-attachments/assets/0b470d4c-4087-4e3c-968c-ced5584d3eee)
-![image](https://github.com/user-attachments/assets/65f69992-bea4-4b34-8969-46b9151074ba)
-![image](https://github.com/user-attachments/assets/99801b19-b13c-4d2e-855b-cf441140a16c)
 
 
