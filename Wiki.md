@@ -40,12 +40,6 @@ Dare to Knock In and show what you're made of!
           <img height="100" src="https://github.com/user-attachments/assets/6f991948-1ded-4301-9d7c-29e01ed1c04a">
         </a>
 		<br>
-      <td align="center" valign="top">
-        <img width="250" height="250" src="https://github.com/user-attachments/assets/613ea0f3-d434-4e4d-9423-67523047e5f2">
-        <br>
-        <h3>Rugal</h3>
-        <br>
-          <img height="100" src="https://github.com/user-attachments/assets/6f991948-1ded-4301-9d7c-29e01ed1c04a">
         </a>
       </td>
 
