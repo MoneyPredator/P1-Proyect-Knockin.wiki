@@ -19,17 +19,16 @@ Dare to Knock In and show what you're made of!
            <img height="100"  src="https://github.com/user-attachments/assets/d0aab971-dae8-43f9-8854-9502b05ae0ea" >
       </td>
       <td align="center" valign="top">
-        <img width="250" height="250" src="https://github.com/jhnns.png?s=150">
+        <img width="250" height="250" src="![Broly](https://github.com/user-attachments/assets/d4be5536-e02b-4bdb-a488-bdbc4ecfdc81)">
         <br>
-        <a href="https://github.com/jhnns">Johannes Ewald</a>
-        <p>Loaders &amp; Plugins</p>
+        <h3>Broly</h3>
         <br>
-        <p>Early adopter of webpack</p>
+           <img height="100"  src="![Dragon_Ball_Z_Logo_C](https://github.com/user-attachments/assets/59e05d83-0c5e-4529-8a53-52552db01b06)" >
       </td>
       <td align="center" width="20%" valign="top">
         <img width="250" height="250" src="https://github.com/TheLarkInn.png?s=150">
         <br>
-        <a href="https://github.com/TheLarkInn">Sean T. Larkin</a>
+        <h3>Broly</h3>
         <p>Public Relations</p>
         <br>
         <p>Founder of the core team</p>
@@ -37,7 +36,7 @@ Dare to Knock In and show what you're made of!
       <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/spacek33z.png?s=150">
         <br>
-        <a href="https://github.com/spacek33z">Kees Kluskens</a>
+        <h3>Broly</h3>
         <p>Development</p>
         <br>
         <p>Sponsor</p>
