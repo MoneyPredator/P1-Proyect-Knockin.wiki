@@ -42,32 +42,32 @@ Dare to Knock In and show what you're made of!
     </tr>
     <tr>
       <td align="center" valign="top" style="width: 25%;">
-        <img width="250" height="250" src="URL_DE_TU_IMAGEN_1">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/369fb362-4c74-426f-b38a-c1c188a03bbf">
         <br>
-        <h3>Personaje Extra 1</h3>
+        <h3>Guts</h3>
         <br>
-        <img height="100" src="URL_IMAGEN_PEQUEÑA_1">
+        <img height="100" src="https://github.com/user-attachments/assets/c5c27a89-28f4-4a3e-8d59-0c0ecb69833c">
       </td>
       <td align="center" valign="top" style="width: 25%;">
-        <img width="250" height="250" src="URL_DE_TU_IMAGEN_2">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/a76b136f-bea7-4817-84eb-fbbe0c36a99f">
         <br>
-        <h3>Personaje Extra 2</h3>
+        <h3>Sans</h3>
         <br>
-        <img height="100" src="URL_IMAGEN_PEQUEÑA_2">
+        <img height="100" src="https://github.com/user-attachments/assets/695b46dd-c497-4e1e-83e1-0125611475f0">
       </td>
       <td align="center" valign="top" style="width: 25%;">
-        <img width="250" height="250" src="URL_DE_TU_IMAGEN_3">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/7e88e7a7-895c-4bb8-9195-5d9038d83560">
         <br>
-        <h3>Personaje Extra 3</h3>
+        <h3>Yuhiro Hanma</h3>
         <br>
-        <img height="100" src="URL_IMAGEN_PEQUEÑA_3">
+        <img height="100" src="https://github.com/user-attachments/assets/04f5b3a2-9f6b-484b-b428-4c8e6bce53c2">
       </td>
       <td align="center" valign="top" style="width: 25%;">
-        <img width="250" height="250" src="URL_DE_TU_IMAGEN_4">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/44ee56fe-ebf1-4137-8677-b47ba284d0a9">
         <br>
-        <h3>Personaje Extra 4</h3>
+        <h3>Naruto Sage</h3>
         <br>
-        <img height="100" src="URL_IMAGEN_PEQUEÑA_4">
+        <img height="100" src="https://github.com/user-attachments/assets/5767bd7f-de97-411e-b283-df1c02b99f05">
       </td>
     </tr>
   </tbody>
