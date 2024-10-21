@@ -117,7 +117,6 @@ Dare to Knock In and show what you're made of!
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/4edf5bfc-50cf-415d-a1a0-4fb7d4919b60">
       </td>
-
     </tr>
   </tbody>
 </table>
