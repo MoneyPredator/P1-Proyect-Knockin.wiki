@@ -92,7 +92,7 @@ Dare to Knock In and show what you're made of!
         <img height="100" src="https://github.com/user-attachments/assets/4a11287f-8d96-4cce-99ce-f545f7730cda">
       </td>
       <td align="center" valign="top">
-        <img width="250" height="250" src="https://github.com/user-attachments/assets/725aeac5-6c8d-42e0-833a-84f5f6381b6d">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/67ded728-d91c-457f-b06b-645c79f2eee0">
         <br>
         <h3>Chun Li</h3>
         <br>
