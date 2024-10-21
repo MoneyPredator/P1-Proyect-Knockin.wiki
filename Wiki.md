@@ -41,6 +41,14 @@ Dare to Knock In and show what you're made of!
         </a>
 		<br>
       </td>
+
+      <td align="center" valign="top">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/d4be5536-e02b-4bdb-a488-bdbc4ecfdc81">
+        <br>
+        <h3>Broly</h3>
+        <br>
+           <img height="100"  src="https://github.com/user-attachments/assets/59e05d83-0c5e-4529-8a53-52552db01b06" >
+      </td>
      </tr>
   </tbody>
 </table>
