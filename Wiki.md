@@ -68,6 +68,12 @@ Dare to Knock In and show what you're made of!
         <h3>Naruto Sage</h3>
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/5767bd7f-de97-411e-b283-df1c02b99f05">
+      <td align="center" valign="top" style="width: 25%;">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/7e88e7a7-895c-4bb8-9195-5d9038d83560">
+        <br>
+        <h3>Yuhiro Hanma</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/04f5b3a2-9f6b-484b-b428-4c8e6bce53c2">
       </td>
     </tr>
   </tbody>
