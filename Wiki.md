@@ -19,11 +19,11 @@ Dare to Knock In and show what you're made of!
            <img height="100"  src="https://github.com/user-attachments/assets/d0aab971-dae8-43f9-8854-9502b05ae0ea" >
       </td>
       <td align="center" valign="top">
-        <img width="250" height="250" src="![Broly](https://github.com/user-attachments/assets/d4be5536-e02b-4bdb-a488-bdbc4ecfdc81)">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/d4be5536-e02b-4bdb-a488-bdbc4ecfdc81">
         <br>
         <h3>Broly</h3>
         <br>
-           <img height="100"  src="![Dragon_Ball_Z_Logo_C](https://github.com/user-attachments/assets/59e05d83-0c5e-4529-8a53-52552db01b06)" >
+           <img height="100"  src="https://github.com/user-attachments/assets/59e05d83-0c5e-4529-8a53-52552db01b06" >
       </td>
       <td align="center" width="20%" valign="top">
         <img width="250" height="250" src="https://github.com/TheLarkInn.png?s=150">
