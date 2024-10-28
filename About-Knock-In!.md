@@ -134,6 +134,56 @@ Dare to Knock In and show what you're made of!
         <br>
         <img height="100" src="https://github.com/user-attachments/assets/384de191-ae48-4324-b0bb-221aec8c2911">
       </td>
+      <td align="center" valign="top">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/fc9f10c7-01b6-4743-8120-94d3aba03651">
+        <br>
+        <h3>Goku</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/59e05d83-0c5e-4529-8a53-52552db01b06">
+      </td>
+      <td align="center" valign="top">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/f4248bf6-f987-4d00-9230-efa0c6413866">
+        <br>
+        <h3>Gojo</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/1b8f3e85-4d8a-45d1-9d4f-acad5dd5cae6">
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Quinta tabla -->
+<table style="width: 100%; table-layout: fixed;">
+  <tbody>
+    <tr>
+      <td align="center" valign="top">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/bc1c394e-19ff-441d-b324-ada74274fdcc">
+        <br>
+        <h3>Jesus</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/faaf71cf-e036-4bff-bba7-fb6d1a7bca13">
+      </td>
+      <td align="center" valign="top">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/c5a597b3-6068-4180-827e-ec53b5b0970f">
+        <br>
+        <h3>Spider-Man</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/d3c4308d-467d-40a6-b5c2-cf47b490f429">
+      </td>
+      <td align="center" valign="top">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/9cb452f7-2c43-45a6-a93f-eb766f6b73b9">
+        <br>
+        <h3>Batman</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/3370cf0d-844e-4591-bfdb-26a2ab0e2558">
+      </td>
+      <td align="center" valign="top">
+        <img width="250" height="250" src="https://github.com/user-attachments/assets/533b4ea5-44a9-4924-9390-97e15a5622ae">
+        <br>
+        <h3>???</h3>
+        <br>
+        <img height="100" src="https://github.com/user-attachments/assets/315d932f-4340-4b42-b38b-c71fa010f932">
+      </td>
     </tr>
   </tbody>
 </table>
