@@ -168,7 +168,7 @@ Dare to Knock In and show what you're made of!
         <br>
         <h3>Spider-Man</h3>
         <br>
-        <img height="100" src="https://github.com/user-attachments/assets/d3c4308d-467d-40a6-b5c2-cf47b490f429">
+        <img height="100" src="https://github.com/user-attachments/assets/b1582e0e-c4f0-4782-922b-803f549bc6c1">
       </td>
       <td align="center" valign="top">
         <img width="250" height="250" src="https://github.com/user-attachments/assets/9cb452f7-2c43-45a6-a93f-eb766f6b73b9">
